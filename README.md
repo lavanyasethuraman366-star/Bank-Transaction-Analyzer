@@ -269,7 +269,7 @@ python -m pip install seaborn matplotlib jupyter jinja2
 [python -m streamlit run app.py](https://bank-transaction-analyzer-7pbldwsiyo9jnthqjqketj.streamlit.app/)
 ```
 
-Open **http://localhost:8501** in your browser if it does not open automatically. The dashboard uses the final dataset first and the cleaned dataset as a fallback; no upload is needed. Keep the raw CSV for notebook analysis rather than dashboard use.
+Open **(https://bank-transaction-analyzer-7pbldwsiyo9jnthqjqketj.streamlit.app/)** in your browser if it does not open automatically. The dashboard uses the final dataset first and the cleaned dataset as a fallback; no upload is needed. Keep the raw CSV for notebook analysis rather than dashboard use.
 
 To stop the local server, press `Ctrl+C` in the terminal.
 
