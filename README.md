@@ -218,25 +218,21 @@ These are proposed actions for the synthetic case study, not proven outcomes fro
 
 ## 📁 Project structure
 
+## 📁 Project Structure
+
 ```text
-Bank_Transaction_Analyzer/
+Bank-Transaction-Analyzer/
+├── README.md
 ├── app.py
 ├── requirements.txt
-├── README.md
-├── Bank_Transaction_Analyser.ipynb
 ├── BTA_Project.ipynb
+├── Bank_Transaction_Analyser.ipynb
 ├── Bank_Transaction_Analyzer_Raw_Dataset.csv
-├── Bank_Transaction_Analyzer_Cleaned_Dataset.csv
 ├── Bank_Transaction_Analyzer_Final_Dataset.csv
-├── Channel_Performance_Report.csv
-├── City_Performance_Report.csv
-├── Customer_Behaviour_Analysis.csv
-├── Customer_Retention_Report.csv
-├── Customer_Segment_Summary.csv
-├── Monthly_Growth_Report.csv
 ├── RFM_Customer_Analysis.csv
+├── Customer_Retention_Report.csv
 ├── Transaction_Anomaly_Report.csv
-├── Bank_Transaction_Analyzer_Final_Presentation.pptx
+├── .gitignore
 └── images/
     ├── Executive_Overview.png
     ├── Financial_Trends.png
@@ -247,7 +243,6 @@ Bank_Transaction_Analyzer/
     ├── Pareto_Analysis.png
     └── Transaction_Anomaly_Detection.png
 ```
-
 ## 🚀 Installation and execution
 
 ### 1. Open the project folder
